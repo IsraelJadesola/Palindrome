@@ -1,0 +1,107 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  color: #470505;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-align: center;
+  text-shadow: 0 2px 8px #b0c4de;
+}
+
+.container {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #b0c4de;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  transition: border 0.2s;
+
+}
+
+input[type="text"]:focus {
+  border-color: #6a89cc;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #6a89cc 0%, #b8e994 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #b0c4de;
+  transition: background 0.5s;
+  margin-bottom: 20px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #b8e994 0%, #6a89cc 100%);
+}
+.paliDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+  width: 60%;
+  margin: auto;
+  min-height: 30px;
+  border-radius: 20px;
+}
+#paliDisplay {
+  font-size: 1.3rem;
+  color: #023d35;
+}
+
+.note {
+  font-size: 1rem;
+  color: #6a89cc;
+  background: #f7faff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #b0c4de;
+  max-width: 400px;
+  text-align: center;
+}
+strong {
+  color: #cc6a6a;
+  font-size: 1.4rem;
+  display: block;
+}
+
+@media (max-width: 500px) {
+  .container,
+  .note {
+    padding: 1rem;
+    max-width: 95vw;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
